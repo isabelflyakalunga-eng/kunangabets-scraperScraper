@@ -1,0 +1,47 @@
+[
+  {
+    "id": "dd09c865-0c19-490e-b7f1-ff089d122c4b",
+    "datetime": "2026-06-22T06:16:07.311Z",
+    "evento": "Petro de Luanda vs Sagrada Esperança",
+    "mercado": "1X2",
+    "casaA": "Ebet",
+    "oddA": 2.08,
+    "casaB": "Mobet",
+    "oddB": 2.17,
+    "stakeA": 500,
+    "stakeB": 500,
+    "lucro": 40,
+    "percentual": 6.06,
+    "vista": false
+  },
+  {
+    "id": "411c919e-a88a-4ff1-ba8b-c7c79ff35740",
+    "datetime": "2026-06-22T06:16:07.311Z",
+    "evento": "Interclube vs 1º de Agosto",
+    "mercado": "Over/Under",
+    "casaA": "Ebet",
+    "oddA": 2.21,
+    "casaB": "Elephanbet",
+    "oddB": 2.44,
+    "stakeA": 500,
+    "stakeB": 500,
+    "lucro": 104,
+    "percentual": 16,
+    "vista": true
+  },
+  {
+    "id": "adea98d6-172f-429b-ba1d-1d00ec46ebe9",
+    "datetime": "2026-06-22T06:16:07.311Z",
+    "evento": "Recreativo do Libolo vs Académica",
+    "mercado": "Ambas Marcam",
+    "casaA": "Ebet",
+    "oddA": 2.21,
+    "casaB": "Premierbet",
+    "oddB": 2.44,
+    "stakeA": 500,
+    "stakeB": 500,
+    "lucro": 106,
+    "percentual": 15.91,
+    "vista": false
+  }
+]
